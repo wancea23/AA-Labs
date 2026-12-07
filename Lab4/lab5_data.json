@@ -3,140 +3,140 @@
     "algorithm": "Dijkstra",
     "graph_type": "Sparse",
     "num_vertices": 10,
-    "elapsed_ms": 0.2298,
+    "elapsed_ms": 0.0633,
     "peak_memory_kb": 0.2
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Sparse",
     "num_vertices": 10,
-    "elapsed_ms": 0.2124,
-    "peak_memory_kb": 1.08
+    "elapsed_ms": 0.306,
+    "peak_memory_kb": 1.11
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Sparse",
     "num_vertices": 25,
-    "elapsed_ms": 0.0398,
+    "elapsed_ms": 0.0858,
     "peak_memory_kb": 0.37
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Sparse",
     "num_vertices": 25,
-    "elapsed_ms": 1.106,
+    "elapsed_ms": 1.8275,
     "peak_memory_kb": 5.47
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Sparse",
     "num_vertices": 50,
-    "elapsed_ms": 0.0759,
+    "elapsed_ms": 0.1704,
     "peak_memory_kb": 0.62
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Sparse",
     "num_vertices": 50,
-    "elapsed_ms": 8.5269,
+    "elapsed_ms": 14.8575,
     "peak_memory_kb": 20.38
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Sparse",
     "num_vertices": 100,
-    "elapsed_ms": 0.1389,
+    "elapsed_ms": 0.2782,
     "peak_memory_kb": 1.08
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Sparse",
     "num_vertices": 100,
-    "elapsed_ms": 46.2797,
+    "elapsed_ms": 94.4485,
     "peak_memory_kb": 80.67
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Sparse",
     "num_vertices": 250,
-    "elapsed_ms": 0.4003,
+    "elapsed_ms": 0.8034,
     "peak_memory_kb": 2.84
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Sparse",
     "num_vertices": 250,
-    "elapsed_ms": 725.8963,
+    "elapsed_ms": 809.217,
     "peak_memory_kb": 499.98
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Dense",
     "num_vertices": 10,
-    "elapsed_ms": 0.0183,
+    "elapsed_ms": 0.0339,
     "peak_memory_kb": 0.19
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Dense",
     "num_vertices": 10,
-    "elapsed_ms": 0.2317,
+    "elapsed_ms": 0.3463,
     "peak_memory_kb": 1.05
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Dense",
     "num_vertices": 25,
-    "elapsed_ms": 0.0726,
+    "elapsed_ms": 0.1205,
     "peak_memory_kb": 0.65
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Dense",
     "num_vertices": 25,
-    "elapsed_ms": 1.8981,
+    "elapsed_ms": 2.4289,
     "peak_memory_kb": 5.27
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Dense",
     "num_vertices": 50,
-    "elapsed_ms": 0.2065,
+    "elapsed_ms": 0.837,
     "peak_memory_kb": 1.28
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Dense",
     "num_vertices": 50,
-    "elapsed_ms": 11.269,
+    "elapsed_ms": 27.2251,
     "peak_memory_kb": 20.23
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Dense",
     "num_vertices": 100,
-    "elapsed_ms": 0.4652,
+    "elapsed_ms": 1.1577,
     "peak_memory_kb": 2.92
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Dense",
     "num_vertices": 100,
-    "elapsed_ms": 74.2682,
+    "elapsed_ms": 111.4408,
     "peak_memory_kb": 80.66
   },
   {
     "algorithm": "Dijkstra",
     "graph_type": "Dense",
     "num_vertices": 200,
-    "elapsed_ms": 2.1435,
+    "elapsed_ms": 2.7653,
     "peak_memory_kb": 6.23
   },
   {
     "algorithm": "Floyd-Warshall",
     "graph_type": "Dense",
     "num_vertices": 200,
-    "elapsed_ms": 506.7298,
+    "elapsed_ms": 832.1299,
     "peak_memory_kb": 320.9
   }
 ]

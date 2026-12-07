@@ -3,7 +3,7 @@
     "algorithm": "DFS",
     "graph_type": "Sparse Random",
     "num_vertices": 50,
-    "elapsed_ms": 0.3212,
+    "elapsed_ms": 0.2554,
     "peak_memory_kb": 1.27,
     "max_stack_depth": 36,
     "nodes_visited": 50
@@ -12,7 +12,7 @@
     "algorithm": "BFS",
     "graph_type": "Sparse Random",
     "num_vertices": 50,
-    "elapsed_ms": 0.1257,
+    "elapsed_ms": 0.5054,
     "peak_memory_kb": 1.6,
     "max_stack_depth": 20,
     "nodes_visited": 50
@@ -21,7 +21,7 @@
     "algorithm": "DFS",
     "graph_type": "Sparse Random",
     "num_vertices": 100,
-    "elapsed_ms": 0.2052,
+    "elapsed_ms": 0.6107,
     "peak_memory_kb": 2.21,
     "max_stack_depth": 72,
     "nodes_visited": 100
@@ -30,7 +30,7 @@
     "algorithm": "BFS",
     "graph_type": "Sparse Random",
     "num_vertices": 100,
-    "elapsed_ms": 0.1046,
+    "elapsed_ms": 0.532,
     "peak_memory_kb": 2.93,
     "max_stack_depth": 32,
     "nodes_visited": 100
@@ -39,7 +39,7 @@
     "algorithm": "DFS",
     "graph_type": "Sparse Random",
     "num_vertices": 250,
-    "elapsed_ms": 0.504,
+    "elapsed_ms": 1.6207,
     "peak_memory_kb": 5.45,
     "max_stack_depth": 176,
     "nodes_visited": 250
@@ -48,7 +48,7 @@
     "algorithm": "BFS",
     "graph_type": "Sparse Random",
     "num_vertices": 250,
-    "elapsed_ms": 0.2566,
+    "elapsed_ms": 0.464,
     "peak_memory_kb": 5.87,
     "max_stack_depth": 88,
     "nodes_visited": 250
@@ -57,7 +57,7 @@
     "algorithm": "DFS",
     "graph_type": "Sparse Random",
     "num_vertices": 500,
-    "elapsed_ms": 1.1935,
+    "elapsed_ms": 2.3214,
     "peak_memory_kb": 10.86,
     "max_stack_depth": 337,
     "nodes_visited": 500
@@ -66,7 +66,7 @@
     "algorithm": "BFS",
     "graph_type": "Sparse Random",
     "num_vertices": 500,
-    "elapsed_ms": 0.533,
+    "elapsed_ms": 1.2305,
     "peak_memory_kb": 10.3,
     "max_stack_depth": 161,
     "nodes_visited": 500
@@ -75,7 +75,7 @@
     "algorithm": "DFS",
     "graph_type": "Sparse Random",
     "num_vertices": 1000,
-    "elapsed_ms": 2.7635,
+    "elapsed_ms": 6.9018,
     "peak_memory_kb": 20.8,
     "max_stack_depth": 643,
     "nodes_visited": 1000
@@ -84,7 +84,7 @@
     "algorithm": "BFS",
     "graph_type": "Sparse Random",
     "num_vertices": 1000,
-    "elapsed_ms": 1.2453,
+    "elapsed_ms": 1.5633,
     "peak_memory_kb": 19.8,
     "max_stack_depth": 321,
     "nodes_visited": 1000
@@ -93,7 +93,7 @@
     "algorithm": "DFS",
     "graph_type": "Sparse Random",
     "num_vertices": 2500,
-    "elapsed_ms": 7.0749,
+    "elapsed_ms": 13.7105,
     "peak_memory_kb": 53.64,
     "max_stack_depth": 1640,
     "nodes_visited": 2500
@@ -102,7 +102,7 @@
     "algorithm": "BFS",
     "graph_type": "Sparse Random",
     "num_vertices": 2500,
-    "elapsed_ms": 3.8326,
+    "elapsed_ms": 9.7452,
     "peak_memory_kb": 47.57,
     "max_stack_depth": 841,
     "nodes_visited": 2500
@@ -111,7 +111,7 @@
     "algorithm": "DFS",
     "graph_type": "Sparse Random",
     "num_vertices": 5000,
-    "elapsed_ms": 13.9248,
+    "elapsed_ms": 28.0252,
     "peak_memory_kb": 105.43,
     "max_stack_depth": 3219,
     "nodes_visited": 5000
@@ -120,7 +120,7 @@
     "algorithm": "BFS",
     "graph_type": "Sparse Random",
     "num_vertices": 5000,
-    "elapsed_ms": 8.3133,
+    "elapsed_ms": 18.2993,
     "peak_memory_kb": 91.55,
     "max_stack_depth": 1565,
     "nodes_visited": 5000
@@ -129,7 +129,7 @@
     "algorithm": "DFS",
     "graph_type": "Dense Random",
     "num_vertices": 50,
-    "elapsed_ms": 0.3563,
+    "elapsed_ms": 0.6327,
     "peak_memory_kb": 5.57,
     "max_stack_depth": 550,
     "nodes_visited": 50
@@ -138,7 +138,7 @@
     "algorithm": "BFS",
     "graph_type": "Dense Random",
     "num_vertices": 50,
-    "elapsed_ms": 0.0771,
+    "elapsed_ms": 0.1374,
     "peak_memory_kb": 1.59,
     "max_stack_depth": 46,
     "nodes_visited": 50
@@ -147,7 +147,7 @@
     "algorithm": "DFS",
     "graph_type": "Dense Random",
     "num_vertices": 100,
-    "elapsed_ms": 1.6749,
+    "elapsed_ms": 5.7643,
     "peak_memory_kb": 21.77,
     "max_stack_depth": 2352,
     "nodes_visited": 100
@@ -156,7 +156,7 @@
     "algorithm": "BFS",
     "graph_type": "Dense Random",
     "num_vertices": 100,
-    "elapsed_ms": 0.1765,
+    "elapsed_ms": 0.3744,
     "peak_memory_kb": 2.93,
     "max_stack_depth": 90,
     "nodes_visited": 100
@@ -165,7 +165,7 @@
     "algorithm": "DFS",
     "graph_type": "Dense Random",
     "num_vertices": 250,
-    "elapsed_ms": 10.6817,
+    "elapsed_ms": 22.2035,
     "peak_memory_kb": 137.57,
     "max_stack_depth": 15329,
     "nodes_visited": 250
@@ -174,7 +174,7 @@
     "algorithm": "BFS",
     "graph_type": "Dense Random",
     "num_vertices": 250,
-    "elapsed_ms": 0.698,
+    "elapsed_ms": 1.9911,
     "peak_memory_kb": 6.38,
     "max_stack_depth": 241,
     "nodes_visited": 250
@@ -183,7 +183,7 @@
     "algorithm": "DFS",
     "graph_type": "Dense Random",
     "num_vertices": 500,
-    "elapsed_ms": 45.2134,
+    "elapsed_ms": 65.565,
     "peak_memory_kb": 496.3,
     "max_stack_depth": 61963,
     "nodes_visited": 500
@@ -192,7 +192,7 @@
     "algorithm": "BFS",
     "graph_type": "Dense Random",
     "num_vertices": 500,
-    "elapsed_ms": 3.0801,
+    "elapsed_ms": 8.1916,
     "peak_memory_kb": 12.39,
     "max_stack_depth": 491,
     "nodes_visited": 500
@@ -201,7 +201,7 @@
     "algorithm": "DFS",
     "graph_type": "Dense Random",
     "num_vertices": 1000,
-    "elapsed_ms": 180.4748,
+    "elapsed_ms": 238.0649,
     "peak_memory_kb": 2023.83,
     "max_stack_depth": 248383,
     "nodes_visited": 1000
@@ -210,7 +210,7 @@
     "algorithm": "BFS",
     "graph_type": "Dense Random",
     "num_vertices": 1000,
-    "elapsed_ms": 11.7838,
+    "elapsed_ms": 19.0922,
     "peak_memory_kb": 24.96,
     "max_stack_depth": 989,
     "nodes_visited": 1000
@@ -219,7 +219,7 @@
     "algorithm": "DFS",
     "graph_type": "Binary Tree",
     "num_vertices": 50,
-    "elapsed_ms": 0.1233,
+    "elapsed_ms": 0.2097,
     "peak_memory_kb": 0.95,
     "max_stack_depth": 6,
     "nodes_visited": 50
@@ -228,7 +228,7 @@
     "algorithm": "BFS",
     "graph_type": "Binary Tree",
     "num_vertices": 50,
-    "elapsed_ms": 0.0772,
+    "elapsed_ms": 0.117,
     "peak_memory_kb": 1.59,
     "max_stack_depth": 25,
     "nodes_visited": 50
@@ -237,7 +237,7 @@
     "algorithm": "DFS",
     "graph_type": "Binary Tree",
     "num_vertices": 100,
-    "elapsed_ms": 0.2442,
+    "elapsed_ms": 0.4665,
     "peak_memory_kb": 1.77,
     "max_stack_depth": 7,
     "nodes_visited": 100
@@ -246,7 +246,7 @@
     "algorithm": "BFS",
     "graph_type": "Binary Tree",
     "num_vertices": 100,
-    "elapsed_ms": 0.1117,
+    "elapsed_ms": 0.3485,
     "peak_memory_kb": 2.93,
     "max_stack_depth": 50,
     "nodes_visited": 100
@@ -255,7 +255,7 @@
     "algorithm": "DFS",
     "graph_type": "Binary Tree",
     "num_vertices": 250,
-    "elapsed_ms": 0.6621,
+    "elapsed_ms": 1.1103,
     "peak_memory_kb": 4.23,
     "max_stack_depth": 8,
     "nodes_visited": 250
@@ -264,7 +264,7 @@
     "algorithm": "BFS",
     "graph_type": "Binary Tree",
     "num_vertices": 250,
-    "elapsed_ms": 0.8526,
+    "elapsed_ms": 0.5085,
     "peak_memory_kb": 5.87,
     "max_stack_depth": 125,
     "nodes_visited": 250
@@ -273,7 +273,7 @@
     "algorithm": "DFS",
     "graph_type": "Binary Tree",
     "num_vertices": 500,
-    "elapsed_ms": 1.3299,
+    "elapsed_ms": 2.2326,
     "peak_memory_kb": 8.15,
     "max_stack_depth": 9,
     "nodes_visited": 500
@@ -282,7 +282,7 @@
     "algorithm": "BFS",
     "graph_type": "Binary Tree",
     "num_vertices": 500,
-    "elapsed_ms": 1.5913,
+    "elapsed_ms": 0.7061,
     "peak_memory_kb": 10.82,
     "max_stack_depth": 250,
     "nodes_visited": 500
@@ -291,7 +291,7 @@
     "algorithm": "DFS",
     "graph_type": "Binary Tree",
     "num_vertices": 1000,
-    "elapsed_ms": 2.3414,
+    "elapsed_ms": 3.7019,
     "peak_memory_kb": 16.59,
     "max_stack_depth": 10,
     "nodes_visited": 1000
@@ -300,7 +300,7 @@
     "algorithm": "BFS",
     "graph_type": "Binary Tree",
     "num_vertices": 1000,
-    "elapsed_ms": 1.5076,
+    "elapsed_ms": 1.9038,
     "peak_memory_kb": 21.35,
     "max_stack_depth": 500,
     "nodes_visited": 1000
@@ -309,7 +309,7 @@
     "algorithm": "DFS",
     "graph_type": "Binary Tree",
     "num_vertices": 2500,
-    "elapsed_ms": 6.2081,
+    "elapsed_ms": 8.7942,
     "peak_memory_kb": 39.71,
     "max_stack_depth": 12,
     "nodes_visited": 2500
@@ -318,7 +318,7 @@
     "algorithm": "BFS",
     "graph_type": "Binary Tree",
     "num_vertices": 2500,
-    "elapsed_ms": 5.0247,
+    "elapsed_ms": 8.2967,
     "peak_memory_kb": 50.66,
     "max_stack_depth": 1250,
     "nodes_visited": 2500
@@ -327,7 +327,7 @@
     "algorithm": "DFS",
     "graph_type": "Binary Tree",
     "num_vertices": 5000,
-    "elapsed_ms": 10.6582,
+    "elapsed_ms": 18.5687,
     "peak_memory_kb": 80.09,
     "max_stack_depth": 13,
     "nodes_visited": 5000
@@ -336,7 +336,7 @@
     "algorithm": "BFS",
     "graph_type": "Binary Tree",
     "num_vertices": 5000,
-    "elapsed_ms": 10.2057,
+    "elapsed_ms": 12.6172,
     "peak_memory_kb": 92.07,
     "max_stack_depth": 2500,
     "nodes_visited": 5000
